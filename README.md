@@ -43,4 +43,4 @@ sudo pacman -S --overwrite /etc/pacman.d/berserk-mirrorlist berserk-mirrorlist
 sudo mv /etc/pacman.d/berserk-mirrorlist.pacnew /etc/pacman.d/berserk-mirrorlist
 ```
 
-Mirrors, in order: [packages.berserkarch.org](https://packages.berserkarch.org) (Cloudflare R2), then GitLab and GitHub.
+Mirrors, in order: `packages.berserkarch.org` (Cloudflare R2), then GitLab and GitHub.
